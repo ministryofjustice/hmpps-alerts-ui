@@ -68,7 +68,7 @@ export type ManageAlertRestrictionsJourney = Partial<{
 
 export declare global {
   namespace Express {
-    interface User {
+    interface User extends Partial<HmppsUser> {
       username: string
       token: string
       authSource: string

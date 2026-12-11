@@ -1,4 +1,5 @@
-import { UUID } from 'crypto'
+import type { UUID } from 'node:crypto'
+import type CaseLoad from '@ministryofjustice/hmpps-connect-dps-components/dist/types/CaseLoad'
 
 export type AuthSource = 'nomis' | 'delius' | 'external' | 'azuread'
 
@@ -63,12 +64,4 @@ export interface AzureADUser extends BaseUser {
 export type HmppsUser = (PrisonUser | ProbationUser | ExternalUser | AzureADUser) & {
   caseloads: CaseLoad[] | undefined
   activeCaseLoadId?: string | undefined
-}
-
-export interface CaseLoad {
-  caseLoadId: string
-  description: string
-  type: string
-  caseloadFunction: string
-  currentlyActive: boolean
 }

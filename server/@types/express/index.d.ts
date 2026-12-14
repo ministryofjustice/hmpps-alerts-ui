@@ -1,6 +1,7 @@
-import { CaseLoad, HmppsUser } from '../../interfaces/hmppsUser'
-import { AlertCode, AlertType, BulkPlanStatus } from '../alerts/alertsApiTypes'
-import { Prisoner } from '../../data/prisonerSearchApiClient'
+import type CaseLoad from '@ministryofjustice/hmpps-connect-dps-components/dist/types/CaseLoad'
+import type { AlertCode, AlertType, BulkPlanStatus } from '../alerts/alertsApiTypes'
+import type { Prisoner } from '../../data/prisonerSearchApiClient'
+import type { HmppsUser } from '../../interfaces/hmppsUser'
 
 export declare module 'express-session' {
   // Declare that the session will potentially contain these additional fields

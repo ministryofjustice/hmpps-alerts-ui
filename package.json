@@ -54,7 +54,7 @@
     "express": "5.3.0",
     "express-session": "^1.19.0",
     "govuk-frontend": "6.6.0",
-    "helmet": "8.3.1",
+    "helmet": "9.0.0",
     "http-errors": "^2.0.1",
     "jwt-decode": "^4.0.0",
     "multer": "^2.5.0",
@@ -129,7 +129,7 @@
   "allowScripts": {
     "@parcel/watcher@2.6.0": true,
     "@sentry/cli@3.8.2": true,
-    "cypress@16.5.0": true,
+    "cypress@16.5.1": true,
     "dtrace-provider@0.8.8": false,
     "esbuild@0.28.2": true,
     "fsevents@2.3.3": true,
